@@ -30,6 +30,18 @@ infra      : docker  linux  git  pi-hole  portainer
 
 Private repositories are available on request: email aymane.aboulhouda@usherbrooke.ca.
 
+#### [`mlr3L0Learn`](https://github.com/AymaneJoestar/mlr3L0Learn) &nbsp;`R package` &nbsp;`open source`
+mlr3 learner for sparse linear regression by L0-regularized best subset selection, wrapping L0Learn. It is now proposed upstream to mlr3extralearners.
+```text
+ mlr3 task ──▶ regr.l0learn ──▶ L0Learn.cvfit()   penalties L0 · L0L1 · L0L2
+                    │           internal cv picks lambda and gamma (min or 1se rule)
+                    └──▶ predict() · selected_features()
+
+ quality    testthat suite · R CMD check on github actions · codecov coverage
+ docs       pkgdown site on netlify · benchmark vignette vs featureless, cv_glmnet, tuned knn
+ upstream   pull request mlr-org/mlr3extralearners#642 · 3 bug reports to L0Learn
+```
+
 #### `ocp-intervention-app` &nbsp;`private` &nbsp;`internship · OCP Group`
 Industrial maintenance platform with an ML urgency classifier, built as a 4-service containerized system during my engineering internship at OCP (Khouribga).
 ```text
@@ -153,6 +165,21 @@ Parametric crop-insurance concept for smallholder farmers: a rule-based risk eng
 ```text
  stack      react · typescript · vite · recharts
 ```
+
+### `> cat ~/open-source.md`
+
+Most of the tools I use every day (Linux, Python, R, Spark, mlr3) exist because people chose to share their work openly. Open source is also how science stays checkable: anyone can read the code behind a result, run it again and improve it.
+
+My first upstream contribution is [`regr.l0learn`](https://github.com/mlr-org/mlr3extralearners/pull/642), a new learner for mlr3extralearners that grew out of [mlr3L0Learn](https://github.com/AymaneJoestar/mlr3L0Learn). While building it I also reported three bugs to [L0Learn](https://github.com/mazumder-lab/L0Learn/issues?q=author%3AAymaneJoestar).
+
+I want to keep contributing to open source projects, especially those that share my values:
+
+- **open science**: research code and data that anyone can read, verify and reuse
+- **the environment**: tools for climate, energy and agriculture, and software that does not waste compute
+- **privacy**: self-hosted, local-first software that leaves people in control of their data
+- **access to information**: knowledge and tools free for everyone, whatever their country or budget
+
+If your project fits, feel free to reach out.
 
 ### `> stats`
 
